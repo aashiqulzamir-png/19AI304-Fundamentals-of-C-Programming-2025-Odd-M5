@@ -39,6 +39,7 @@
 ### Step 12: 
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 void swapv(int, int);
@@ -77,6 +78,7 @@ void swapr(int *x, int *y)
     *y = temp;
     printf("Inside swapr: *x = %d, *y = %d\n", *x, *y);
 }
+~~~
 # Output:
 <img width="537" height="277" alt="image" src="https://github.com/user-attachments/assets/4b76926b-421d-4eda-8fe7-2510c2d48bf0" />
 
@@ -117,6 +119,7 @@ void swapr(int *x, int *y)
 ### Step 10:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int fibo(int x);
@@ -141,6 +144,7 @@ int fibo(int x)
         return x;
     return fibo(x - 1) + fibo(x - 2);
 }
+~~~
 # Output:
 
 <img width="371" height="112" alt="image" src="https://github.com/user-attachments/assets/e99b75eb-7db6-46cc-959e-286217a38aa4" />
@@ -187,6 +191,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 void printEvenOdd(int cur, int limit)
@@ -214,6 +219,7 @@ int main()
     printf("\n");
     return 0;
 }
+~~~
 # Output:
 
 <img width="385" height="262" alt="image" src="https://github.com/user-attachments/assets/ef878e60-d7e1-47b3-8a0f-f6e04bc684ad" />
@@ -259,6 +265,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -288,6 +295,7 @@ int main()
     free(ptr);
     return 0;
 }
+~~~
 # Output:
 
 <img width="367" height="133" alt="image" src="https://github.com/user-attachments/assets/2272f5a6-08a8-41ec-a9aa-ae60f9c36a43" />
@@ -327,6 +335,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 void displayArray(int *arr, int size);
@@ -351,6 +360,7 @@ void displayArray(int *arr, int size)
         printf("%d ", *(arr + i));
     printf("\n");
 }
+~~~
 # Output:
 
 <img width="437" height="105" alt="image" src="https://github.com/user-attachments/assets/96c9a851-626c-4cde-ba13-9f33ddca2f7c" />
